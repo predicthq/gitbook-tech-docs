@@ -1,7 +1,7 @@
 ---
 description: >-
-  Ground AI systems in verified real-world event data and build integrations
-  faster with the MCP server, agent skills, and AI-readable docs.
+  Ground AI systems in verified real-world context and build integrations faster
+  with the MCP server, agent skills, and AI-readable docs.
 ---
 
 # Build with AI

@@ -18,7 +18,7 @@ The same pattern holds in multi-agent systems. An orchestrator coordinating spec
 
 ## Why PredictHQ fits agentic workflows
 
-PredictHQ is the real-world context platform that powers enterprise AI decisions. Several properties make it well-suited to autonomous agent loops.
+PredictHQ is the real-world context platform powering enterprise decisions and AI. Several properties make it well-suited to autonomous agent loops.
 
 **Demand intelligence, not a data dump.** PredictHQ explains more than 60 percent of real-world demand variability. Agents receive calibrated demand signals they can act on directly, not a raw list of events they have to make sense of.
 

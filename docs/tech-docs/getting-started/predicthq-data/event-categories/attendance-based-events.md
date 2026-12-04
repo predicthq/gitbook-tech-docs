@@ -1,7 +1,7 @@
 ---
 description: >-
-  Attendance-based events are gatherings with a start and end date/time, where people
-  come together in one location for entertainment or business.
+  Attendance-based events are gatherings with a start and end date/time, where
+  people come together in one location for entertainment or business.
 ---
 
 # Attendance-based events
@@ -18,7 +18,7 @@ Labels for a sports event provide more information about the type, league, and e
 
 1.  **Sports type**
 
-    The most common sports types in PredictHQ dataset are: `soccer`, `basketball`, `ice-hockey`, `rugby`, `baseball`.
+    The most common sports types in PredictHQ are: `soccer`, `basketball`, `ice-hockey`, `rugby`, `baseball`.
 2.  **Sports league**
 
     The most popular sports leagues in the PredictHQ dataset are: `NFL`, `MLB`, `NHL`, `NBA`.

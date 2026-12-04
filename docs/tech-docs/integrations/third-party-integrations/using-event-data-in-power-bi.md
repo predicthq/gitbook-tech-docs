@@ -69,7 +69,7 @@ There are several ways to connect PredictHQ data to Power BI or other reporting 
 
 [**Snowflake Connection**](using-event-data-in-power-bi.md#snowflake-connection-method): We highly recommend choosing Snowflake as the data source for Power BI due to its robust data warehousing capabilities and seamless integration. Snowflake provides dynamic scalability and real-time data access, enhancing the accuracy and efficiency of reports. Snowflake offers straightforward connectivity and powerful query performance.
 
-[**API Connection**](using-event-data-in-power-bi.md#api-connection-method): Another preferred method for connecting our dynamic events data to Business Intelligence software is to use our robust APIs. This way the report is connected to an ever-updating data source and is always up to date.
+[**API Connection**](using-event-data-in-power-bi.md#api-connection-method): Another preferred method for bringing real-world context into Business Intelligence software is to use our robust APIs. This way the report is connected to the Events API and is always up to date.
 
 ### CSV upload method
 

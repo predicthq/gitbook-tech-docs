@@ -1,6 +1,6 @@
 # Data accuracy
 
-We have a rigorous set of models and algorithms to ensure we’re providing a clean and verified data set. Our machine learning models are working day-in and day-out, which is especially crucial for event data, which is changing all of the time.
+We have a rigorous set of models and algorithms to ensure the real-world context we provide is clean and verified. Our machine learning models are working day-in and day-out, which is especially crucial for event data, which is changing all of the time.
 
 Every event in our API goes through multiple steps to ensure quality and accuracy. Some example steps are:
 

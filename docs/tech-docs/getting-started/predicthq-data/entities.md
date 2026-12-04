@@ -16,7 +16,6 @@ All events happening at the same venue have the same latitude/longitude and stre
 
 The following is an example of the venue entity information returned in the Events API response:
 
-
 ```json
 {
   "entity_id": "hH4zrx9zYLiETvNZQrx2de",
@@ -28,7 +27,7 @@ The following is an example of the venue entity information returned in the Even
 
 ## **Event group entities**
 
-Stored within the entities section on an event, an event group identifies [recurring events](../guides/date-and-time-guides/working-with-recurring-events.md) across the PredictHQ events dataset. For example, The (Summer) Olympics repeats every four years around summer time, therefore we would have an event group that is attached to all of our Summer Olympics events.
+Stored within the entities section on an event, an event group identifies [recurring events](../guides/date-and-time-guides/working-with-recurring-events.md) across the PredictHQ events. For example, The (Summer) Olympics repeats every four years around summer time, therefore we would have an event group that is attached to all of our Summer Olympics events.
 
 Events that are associated with event groups have the `recurring` label and also contain an entity with the type of `event-group` within the event data.
 
@@ -109,7 +108,7 @@ To get back all events linked to an entity you can call the Events API by entity
 
 For example the entity ID for the "Moscone Center - West" is hH4zrx9zYLiETvNZQrx2de. So if you query the events for that ID you get back all events held at the Moscone Center - West. You can then use other filters to narrow down the time period, ranks, or anything else.
 
-&#x20;Here is an example of calling the Events API using the Moscone Center - West entity ID:
+Here is an example of calling the Events API using the Moscone Center - West entity ID:
 
 ```
 GET https://api.predicthq.com/v1/events?entity.id=hH4zrx9zYLiETvNZQrx2de HTTP/1.1

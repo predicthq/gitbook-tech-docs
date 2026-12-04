@@ -8,7 +8,7 @@ description: >-
 
 Event data provides critical insights into activities that can impact businesses. By tracking when and where events occur, businesses can optimize operations, marketing, and resource allocation. For instance, a surge in local events could indicate an increase in customer traffic, enabling businesses to adjust staffing and inventory levels accordingly.
 
-This tutorial demonstrates how to use PredictHQ event data to build a heatmap calendar, starting with a simple build using [JavaScript D3](https://d3js.org/), followed by guidance on filtering and retrieving the underlying event data from PredictHQ's Features API. The goal is to provide a simple example so you can incorporate events into your own calendar view.
+This tutorial demonstrates how to use real-world context from PredictHQ to build a heatmap calendar, starting with a simple build using [JavaScript D3](https://d3js.org/), followed by guidance on filtering and retrieving the underlying event data from PredictHQ's Features API. The goal is to provide a simple example so you can incorporate events into your own calendar view.
 
 ## Heatmap calendars
 
@@ -46,8 +46,8 @@ For more information on the Features API, see [What is the Features API?](../../
 Set the following parameters:
 
 * **Date Range Start**: Set the start date for the period of interest.
-* **Location**: Select one of the predefined locations.&#x20;
-* **Categories**: Choose the event categories to consider.&#x20;
+* **Location**: Select one of the predefined locations.
+* **Categories**: Choose the event categories to consider.
 
 {% hint style="info" %}
 For guidance on effectively querying the Features API, see [#customizing-event-data](displaying-events-in-a-heatmap-calendar.md#customizing-event-data "mention").
@@ -98,9 +98,9 @@ Set the date range as follows:
 
 Set the location as follows:
 
-* Determine the geographical area for which event data is required.&#x20;
+* Determine the geographical area for which event data is required.
 * Configuration: To specify a latitude, longitude, and radius or place ID for a specific city or region, use the `location` field (as in the earlier example calendar).
-* Guidance: For details on how to set locations, refer to [#location-type](../industry-specific-event-filters.md#location-type "mention").&#x20;
+* Guidance: For details on how to set locations, refer to [#location-type](../industry-specific-event-filters.md#location-type "mention").
 
 </details>
 
@@ -111,7 +111,7 @@ Set the location as follows:
 Choose the categories as follows:
 
 * Identify the types of events of interest, such as concerts, sports, or community events.
-* Configuration: In the request body, add `<feature_name>`, specifying `stat` and `phq_rank` as needed (see the Aggregation Statistic and Minimum Event Rank sections).&#x20;
+* Configuration: In the request body, add `<feature_name>`, specifying `stat` and `phq_rank` as needed (see the Aggregation Statistic and Minimum Event Rank sections).
 * Guidance: Start with [features](https://app.gitbook.com/s/kEFs8urDbSJqBmXUI3Lv/features/get-features#available-features) prefixed by `phq_attendance` for [attendance-based categories](../../predicthq-data/event-categories/attendance-based-events.md); other categories may require additional adjustments. For details on how to set event categories, refer to [#relevant-event-categories](../industry-specific-event-filters.md#relevant-event-categories "mention").
 
 </details>
@@ -146,6 +146,6 @@ For an example of calling the API in JavaScript, see the [Observable notebook's 
 
 ## Conclusion
 
-This tutorial has demonstrated how to create a heatmap calendar with PredictHQ’s APIs, from fetching event data to visualizing it interactively. It is an effective tool that helps you plan for events and their impacts, supporting informed, data-driven decisions. Adapt the provided example and customize the heatmap to align with your specific operational needs.&#x20;
+This tutorial has demonstrated how to create a heatmap calendar with PredictHQ’s APIs, from fetching event data to visualizing it interactively. It is an effective tool that helps you plan for events and their impacts, supporting informed, data-driven decisions. Adapt the provided example and customize the heatmap to align with your specific operational needs.
 
 <br>

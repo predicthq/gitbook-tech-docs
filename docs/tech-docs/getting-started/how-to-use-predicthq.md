@@ -7,17 +7,17 @@ description: >-
 
 # How to use PredictHQ
 
-PredictHQ is the real-world context platform powering enterprise AI decisions. You use its verified events, predicted impacts, and demand-calibrated features along a recommended path for each job: train your forecasting models on event features, ground LLMs and agents in verified context at answer time, get event-driven forecasts without building a model, or analyze what drives demand at your locations. This page routes you to the right path and shows how the paths fit together.
+PredictHQ is the real-world context platform powering enterprise decisions and AI. You use its verified events, predicted impacts, and demand-calibrated features along a recommended path for each job: train your forecasting models on event features, ground LLMs and agents in verified context at answer time, get event-driven forecasts without building a model, or analyze what drives demand at your locations. This page routes you to the right path and shows how the paths fit together.
 
 ## Start with the job you're doing
 
-| Your job                                                | Path                                                                        |
-| ------------------------------------------------------- | --------------------------------------------------------------------------- |
-| Improve the accuracy of a forecasting model you own     | [Train your models on event features](#train-your-models-on-event-features) |
-| Get event-driven forecasts without building a model     | [Get forecasts without building a model](#get-forecasts-without-building-a-model) |
-| Stop an LLM or AI agent guessing about the real world   | [Ground your AI in verified context](#ground-your-ai-in-verified-context)   |
-| Understand which events drive demand at your locations  | [Understand what drives your demand](#understand-what-drives-your-demand)   |
-| Show operators the events behind a demand shift         | [Events API](https://app.gitbook.com/s/kEFs8urDbSJqBmXUI3Lv/events/search-events) with `beam.analysis_id` for explainability |
+| Your job                                               | Path                                                                                                                         |
+| ------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
+| Improve the accuracy of a forecasting model you own    | [Train your models on event features](how-to-use-predicthq.md#train-your-models-on-event-features)                           |
+| Get event-driven forecasts without building a model    | [Get forecasts without building a model](how-to-use-predicthq.md#get-forecasts-without-building-a-model)                     |
+| Stop an LLM or AI agent guessing about the real world  | [Ground your AI in verified context](how-to-use-predicthq.md#ground-your-ai-in-verified-context)                             |
+| Understand which events drive demand at your locations | [Understand what drives your demand](how-to-use-predicthq.md#understand-what-drives-your-demand)                             |
+| Show operators the events behind a demand shift        | [Events API](https://app.gitbook.com/s/kEFs8urDbSJqBmXUI3Lv/events/search-events) with `beam.analysis_id` for explainability |
 
 Whichever path you take, the first two steps are the same, and they calibrate everything downstream:
 
