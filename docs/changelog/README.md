@@ -7,6 +7,18 @@ description: >-
 # Changelog
 
 {% updates format="full" %}
+{% update date="2026-12-17" tags="events-api,data-quality,enhancement" %}
+## Predicted Event Spend - major events and traveling fans
+
+Predicted Event Spend better reflects the spend around major events:
+
+* **Major festivals and events**, such as Las Fallas, SXSW, and Coachella, count as high-profile events, so their Predicted Event Spend accounts for the larger spend these events draw.
+* **Events featuring popular sports teams and artists** account for fans who travel to attend, including their accommodation and transportation spend.
+* **Accommodation spend** reflects the range of local hotel prices where price data is available, rather than one average rate per city.
+
+Upcoming events show the updated values. Past events update the next time their event record changes.
+{% endupdate %}
+
 {% update date="2026-11-25" tags="events-api,data-quality,enhancement" %}
 ## Soccer league and scope labeling
 
